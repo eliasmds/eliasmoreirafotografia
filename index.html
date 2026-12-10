@@ -1,268 +1,281 @@
-<!DOCTYPE html> 
-<html lang="pt-BR"> 
-    <head> 
-        <meta charset="UTF-8"> 
-        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-        <meta name="description" content="Elias Moreira Fotografia - Portfólio profissional de fotografia de eventos, esportes e ensaios"> 
-        <meta name="keywords" content="fotógrafo, fotografia, eventos, esportes, ensaios, cobertura profissional"> 
-        <title>Elias Moreira Fotografia - Transformando Momentos em Histórias</title>
-        <link rel="icon" type="image/png" href="Imagens/favicon.png"> 
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"> 
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> 
-        <link rel="stylesheet" href="style.css"> 
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=ADLaM+Display&display=swap"> 
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Aboreto&display=swap"> 
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Aclonica&display=swap"> 
-    </head>     
-    <body> 
-        <!-- NAVBAR -->         
-        <nav class="navbar"> 
-            <div class="nav-container"> 
-                <div class="logo"> 
-                    <picture> 
-                        <img src="Imagens/logo.png" class="logo-img" alt="Logo Elias Moreira Fotografia"> 
-                    </picture>                     
-                </div>                 
-                <ul class="nav-menu"> 
-                    <li>
-                        <a href="#inicio" class="nav-link">Início</a>
-                    </li>                     
-                    <li>
-                        <a href="#sobre" class="nav-link">Sobre</a>
-                    </li>                     
-                    <li>
-                        <a href="#portfolio" class="nav-link">Portfólio</a>
-                    </li>                     
-                    <li>
-                        <a href="#servicos" class="nav-link">Serviços</a>
-                    </li>                     
-                    <li>
-                        <a href="#contato" class="nav-link">Contato</a>
-                    </li>                     
-                </ul>                 
-                <div class="hamburger"> 
-                    <span></span> 
-                    <span></span> 
-                    <span></span> 
-                </div>                 
-            </div>             
-        </nav>         
-        <!-- HERO -->         
-        <section id="inicio" class="hero"> 
-            <div class="hero-background"></div>             
-            <div class="hero-content"> 
-                <h1 class="hero-title fade-in"> 
-                Elias Moreira Fotografia </h1> 
-                <p class="hero-subtitle fade-in"> 
-                Transformando momentos em imagens que contam histórias </p> 
-                <div class="hero-buttons"> 
-                    <a href="#portfolio" class="btn btn-primary"> 
-                    Ver Portfólio </a> 
-                    <a href="https://wa.me/5521966872325?text=Olá%20Elias!%20Gostaria%20de%20orçamento%20para%20meu%20evento" class="btn btn-secondary" target="_blank"> 
-                    Fale comigo no WhatsApp </a> 
-                </div>                 
-            </div>             
-            <div class="scroll-indicator"> 
-                <span></span> 
-            </div>             
-        </section>         
-        <!-- SOBRE -->         
-        <section id="sobre" class="about"> 
-            <div class="container"> 
-                <h2 class="section-title"> 
-                Sobre Mim </h2> 
-                <div class="about-content"> 
-                    <div class="about-text"> 
-                        <p> 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Elias Moreira Fotografia — Portfólio profissional de fotografia de eventos, esportes e ensaios no Rio de Janeiro.">
+    <meta name="keywords" content="fotógrafo Rio de Janeiro, fotografia de eventos, esportes, ensaios externos, Elias Moreira Fotografia">
+    <title>Elias Moreira Fotografia — Transformando Momentos em Histórias</title>
+    <link rel="canonical" href="https://eliasmoreirafotografia.com.br/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Elias Moreira Fotografia — Transformando Momentos em Histórias">
+    <meta property="og:description" content="Portfólio profissional de fotografia de eventos, esportes e ensaios no Rio de Janeiro. Acesse também a loja oficial de fotos.">
+    <meta property="og:url" content="https://eliasmoreirafotografia.com.br/">
+    <meta property="og:image" content="https://eliasmoreirafotografia.com.br/Imagens/BG1.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="Imagens/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Photographer",
+        "name": "Elias Moreira Fotografia",
+        "url": "https://eliasmoreirafotografia.com.br",
+        "image": "https://eliasmoreirafotografia.com.br/Imagens/EU.jpeg",
+        "telephone": "+55-21-96687-2325",
+        "email": "contato@eliasmoreirafotografia.com.br",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Rio de Janeiro",
+            "addressRegion": "RJ",
+            "addressCountry": "BR"
+        },
+        "sameAs": [
+            "https://instagram.com/eliasmoreirafotografia",
+            "https://fotos.eliasmoreirafotografia.com.br"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" aria-label="Página inicial Elias Moreira Fotografia">
+                <img src="Imagens/logo.png" class="logo-img" alt="Logo Elias Moreira Fotografia">
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio" class="nav-link">Início</a></li>
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+                <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+                <li>
+                    <a href="https://fotos.eliasmoreirafotografia.com.br" class="nav-link-store">
+                        <i class="fas fa-camera-retro" aria-hidden="true"></i> Loja de Fotos
+                    </a>
+                </li>
+            </ul>
+            <button type="button" class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Elias Moreira Fotografia</h1>
+            <p class="hero-subtitle">Transformando momentos em imagens que contam histórias</p>
+            <div class="hero-buttons">
+                <a href="https://fotos.eliasmoreirafotografia.com.br" class="btn btn-primary">
+                    <i class="fas fa-images" aria-hidden="true"></i> Encontrar Minhas Fotos
+                </a>
+                <a href="#portfolio" class="btn btn-secondary">Ver Portfólio</a>
+                <a href="https://wa.me/5521966872325?text=Ol%C3%A1%20Elias!%20Gostaria%20de%20or%C3%A7amento%20para%20meu%20evento" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp" aria-hidden="true"></i> Fale comigo no WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre Mim</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
                         Olá! Sou Elias Moreira, fotógrafo profissional apaixonado por capturar os momentos que importam.
-                        Com mais de 5 anos de experiência.
-                        Dedico-me a transformar instantes em memórias eternas através da lente. </p> 
-                        <p> 
+                        Com mais de 5 anos de experiência, dedico-me a transformar instantes em memórias eternas através da lente.
+                    </p>
+                    <p>
                         Minha jornada começou com uma câmera simples e muita curiosidade.
                         Hoje, combino técnica, criatividade e sensibilidade para entregar fotos que não apenas documentam,
-                        mas contam histórias reais e emocionantes. </p> 
-                        <p> 
+                        mas contam histórias reais e emocionantes.
+                    </p>
+                    <p>
                         Especializo-me em <strong>fotografia de eventos</strong>,
                         capturando a essência e a emoção de cada celebração, <strong>fotografia de esportes</strong>,
                         registrando a ação e a adrenalina dos atletas,
                         e <strong>ensaios externos</strong>,
-                        criando imagens artísticas e memoráveis. </p> 
-                        <p> 
+                        criando imagens artísticas e memoráveis.
+                    </p>
+                    <p>
                         Cada projeto é único, e isso é o que me motiva:
                         entender sua visão, suas necessidades e transformar tudo isso em imagens
-                        que vocês amarão por toda a vida. </p> 
-                    </div>                     
-                    <div class="about-image"> 
-                        <img src="Imagens/EU.jpeg" class="about-photo" alt="Elias Moreira fotógrafo"> 
-                    </div>                     
-                </div>                 
-            </div>             
-        </section>         
-        <!-- PORTFÓLIO -->         
-        <section id="portfolio" class="portfolio"> 
-            <div class="container"> 
-                <h2 class="section-title"> 
-                Portfólio </h2> 
-                <h1 class="portfolio-subtitle"> 
-                Clique para ver um pouco do meu trabalho </h1> 
-                <div class="portfolio-grid">
-                    <a href="eventos.html" class="portfolio-link"> <div class="portfolio-item" data-category="eventos">
-                            <img src="Imagens/Capa Evento Casamento.jpg" alt="Cobertura de Eventos">
-                            <div class="portfolio-overlay">
-                                <h3>Eventos</h3>
-                                <p>Casamentos, aniversários, formaturas</p>
-                            </div>
-                        </div></a> 
-                    <div class="portfolio-item" data-category="ensaios"> 
-                        <img src="Imagens/CapaEnsaios.jpg" alt="Ensaios"> 
-                        <a href="ensaios.html"><div class="portfolio-overlay"> 
-                                <h3>Ensaios</h3> 
-                                <p>Retratos artísticos e criativos</p> 
-                            </div></a> 
-                    </div>                     
-                    <a href="https://eliasmoreira.com.br"><div class="portfolio-item" data-category="eventos"> 
-                            <img src="Imagens/CapaEsportes.jpg" alt="Fotografia Esportiva">
-                            <div class="portfolio-overlay">
-                                <h3>Esportes</h3> 
-                                <p>Ação, adrenalina e movimento</p> 
-                            </div>                             
-                        </div></a> 
-                </div>                 
-            </div>             
-        </section>         
-        <!-- SERVIÇOS -->         
-        <section id="servicos" class="services"> 
-            <div class="container"> 
-                <h2 class="section-title"> 
-                Serviços </h2> 
-                <div class="services-grid"> 
-                    <div class="service-card"> 
-                        <div class="service-icon"> 
-                            <i class="fas fa-ring"></i> 
-                        </div>                         
-                        <h3>Eventos</h3> 
-                        <p> 
-                        Casamentos, aniversários, formaturas, festas corporativas.
-                        Cobertura completa para registrar cada momento importante. </p> 
-                    </div>                     
-                    <div class="service-card"> 
-                        <div class="service-icon"> 
-                            <i class="fas fa-running"></i> 
-                        </div>                         
-                        <h3>Esportes</h3> 
-                        <p> 
-                        Fotografia de ação, competições, treinamentos.
-                        Capturo a emoção e a adrenalina do esporte em cada frame. </p> 
-                    </div>                     
-                    <div class="service-card"> 
-                        <div class="service-icon"> 
-                            <i class="fas fa-leaf"></i> 
-                        </div>                         
-                        <h3>Ensaios Externos</h3> 
-                        <p> 
-                        Retratos artísticos, fotoshoots criativos e ensaios em ambientes naturais.
-                        Imagens que expressam personalidade. </p> 
-                    </div>                     
-                    <div class="service-card"> 
-                        <div class="service-icon"> 
-                            <i class="fas fa-video"></i> 
-                        </div>                         
-                        <h3>Cobertura Profissional</h3> 
-                        <p> 
-                        Pacotes customizados com alta qualidade,
-                        entrega rápida e pós-processamento profissional das imagens. </p> 
-                    </div>                     
-                </div>                 
-            </div>             
-        </section>         
-        <!-- CONTATO -->         
-        <section id="contato" class="contact"> 
-            <div class="container"> 
-                <h2 class="section-title"> 
-                Vamos Conversar? </h2> 
-                <div class="contact-content"> 
-                    <div class="contact-text"> 
-                        <p> 
-                        Interessado em meus serviços?
-                        Gostaria de um orçamento ou tem alguma dúvida? </p> 
-                        <p> 
-                        Entre em contato comigo pelo WhatsApp ou pelas redes sociais.
-                        Ficarei feliz em ajudar! </p> 
-                        <div class="contact-info"> 
-                            <div class="info-item"> 
-                                <i class="fas fa-phone"></i> 
-                                <span>+55 (21) 96687-2325</span> 
-                            </div>                             
-                            <div class="info-item"> 
-                                <i class="fas fa-envelope"></i> 
-                                <span>contato@eliasmoreirafotografia.com.br</span> 
-                            </div>                             
-                            <div class="info-item"> 
-                                <i class="fas fa-map-marker-alt"></i> 
-                                <span>Rio de Janeiro, RJ - Brasil</span> 
-                            </div>                             
-                        </div>                         
-                    </div>                     
-                    <div class="contact-cta"> 
-                        <a href="https://wa.me/5521966872325?text=Olá%20Elias!%20Gostaria%20de%20saber%20mais%20sobre%20seus%20serviços" class="btn btn-large" target="_blank"> <i class="fab fa-whatsapp"></i> 
-                        Enviar Mensagem no WhatsApp </a> 
-                    </div>                     
-                </div>                 
-            </div>             
-        </section>         
-        <!-- FOOTER -->         
-        <footer class="footer"> 
-            <div class="container"> 
-                <div class="footer-content"> 
-                    <div class="footer-section"> 
-                        <h4>Elias Moreira Fotografia</h4> 
-                        <p> 
-                        Transformando momentos em imagens que contam histórias </p> 
-                    </div>                     
-                    <div class="footer-section"> 
-                        <h4>Links Rápidos</h4> 
-                        <ul> 
-                            <li>
-                                <a href="#inicio">Início</a>
-                            </li>                             
-                            <li>
-                                <a href="#sobre">Sobre</a>
-                            </li>                             
-                            <li>
-                                <a href="#portfolio">Portfólio</a>
-                            </li>                             
-                            <li>
-                                <a href="#servicos">Serviços</a>
-                            </li>                             
-                        </ul>                         
-                    </div>                     
-                    <div class="footer-section"> 
-                        <h4>Redes Sociais</h4> 
-                        <div class="social-links"> 
-                            <a href="https://instagram.com/eliasmoreirafotografia" target="_blank" rel="noopener noreferrer" class="social-link"> <i class="fab fa-instagram"></i> </a> 
-                            <a href="https://wa.me/5521966872325" target="_blank" rel="noopener noreferrer" class="social-link"> <i class="fab fa-whatsapp"></i> </a> 
-                        </div>                         
-                    </div>                     
-                </div>                 
-                <div class="footer-bottom"> 
-                    <p> 
-                    &copy; 2026 Elias Moreira CNPJ: 66.961.389/0001-40
-                    Todos os direitos reservados. </p> 
-                </div>                 
-            </div>             
-        </footer>         
-        <!-- BOTÃO WHATSAPP -->         
-        <a href="https://wa.me/5521966872325?text=Olá%20Elias!" class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="Fale comigo no WhatsApp"> <i class="fab fa-whatsapp"></i> </a> 
-        <script src="script.js"></script>         
-    </body>
-</html>
-<div vw class="enabled">
-    <div vw-access-button class="active"></div>
-    <div vw-plugin-wrapper>
-        <div class="vw-plugin-top-wrapper"></div>
+                        que vocês amarão por toda a vida.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="Imagens/EU.jpeg" class="about-photo" alt="Elias Moreira fotógrafo" loading="lazy" decoding="async">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfólio</h2>
+            <p class="portfolio-subtitle">Clique para ver um pouco do meu trabalho</p>
+            <div class="portfolio-grid">
+                <a href="eventos.html" class="portfolio-link">
+                    <div class="portfolio-item" data-category="eventos">
+                        <img src="Imagens/Capa Evento Casamento.jpg" alt="Cobertura de Eventos" loading="lazy" decoding="async">
+                        <div class="portfolio-overlay">
+                            <h3>Eventos</h3>
+                            <p>Casamentos, aniversários, formaturas</p>
+                        </div>
+                    </div>
+                </a>
+                <a href="ensaios.html" class="portfolio-link">
+                    <div class="portfolio-item" data-category="ensaios">
+                        <img src="Imagens/CapaEnsaios.jpg" alt="Ensaios Externos" loading="lazy" decoding="async">
+                        <div class="portfolio-overlay">
+                            <h3>Ensaios</h3>
+                            <p>Retratos artísticos e criativos</p>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://eliasmoreira.com.br" class="portfolio-link" target="_blank" rel="noopener noreferrer">
+                    <div class="portfolio-item" data-category="esportes">
+                        <img src="Imagens/CapaEsportes.jpg" alt="Fotografia Esportiva" loading="lazy" decoding="async">
+                        <div class="portfolio-overlay">
+                            <h3>Esportes</h3>
+                            <p>Ação, adrenalina e movimento</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <h2 class="section-title">Serviços</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-ring" aria-hidden="true"></i></div>
+                    <h3>Eventos</h3>
+                    <p>Casamentos, aniversários, formaturas, festas corporativas. Cobertura completa para registrar cada momento importante.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-running" aria-hidden="true"></i></div>
+                    <h3>Esportes</h3>
+                    <p>Fotografia de ação, competições, treinamentos. Capturo a emoção e a adrenalina do esporte em cada frame.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-leaf" aria-hidden="true"></i></div>
+                    <h3>Ensaios Externos</h3>
+                    <p>Retratos artísticos, fotoshoots criativos e ensaios em ambientes naturais. Imagens que expressam personalidade.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-video" aria-hidden="true"></i></div>
+                    <h3>Cobertura Profissional</h3>
+                    <p>Pacotes customizados com alta qualidade, entrega rápida e pós-processamento profissional das imagens.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2 class="section-title">Vamos Conversar?</h2>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <p>Interessado em meus serviços? Gostaria de um orçamento ou tem alguma dúvida?</p>
+                    <p>Entre em contato comigo pelo WhatsApp ou pelas redes sociais. Ficarei feliz em ajudar!</p>
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <a href="tel:+5521966872325">+55 (21) 96687-2325</a>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <a href="mailto:contato@eliasmoreirafotografia.com.br">contato@eliasmoreirafotografia.com.br</a>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            <span>Rio de Janeiro, RJ - Brasil</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <a href="https://wa.me/5521966872325?text=Ol%C3%A1%20Elias!%20Gostaria%20de%20saber%20mais%20sobre%20seus%20servi%C3%A7os" class="btn btn-large" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i> Enviar Mensagem no WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Elias Moreira Fotografia</h4>
+                    <p>Transformando momentos em imagens que contam histórias</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#portfolio">Portfólio</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="https://fotos.eliasmoreirafotografia.com.br">Loja de Fotos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/eliasmoreirafotografia" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://wa.me/5521966872325" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Elias Moreira CNPJ: 66.961.389/0001-40 — Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO WHATSAPP -->
+    <a href="https://wa.me/5521966872325?text=Ol%C3%A1%20Elias!" class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="Fale comigo no WhatsApp" aria-label="Fale comigo no WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
     </div>
-</div>
-<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
-<script>
-    new window.VLibras.Widget('https://vlibras.gov.br/app');
-  </script>
+
+    <script src="script.js"></script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        if (window.VLibras) {
+            new window.VLibras.Widget('https://vlibras.gov.br/app');
+        }
+    </script>
+</body>
+</html>
